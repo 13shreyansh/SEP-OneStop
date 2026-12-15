@@ -2,7 +2,9 @@
 
 > OneStop helps travellers organise evidence, pursue unresolved flight complaints and approve what gets sent on their behalf.
 
-This private repository contains SEP reporting only. It does not contain product source code or consumer case records.
+This public repository contains SEP reporting only. It does not contain product source code or consumer case records.
+
+**Reporting cadence.** We add a full progress update every two months and a short pulse in the intervening months. Reporting commits prefixed `SEP:` are logged to the SEP dashboard through the repository’s push webhook. Formal reports are filed separately in the dashboard.
 
 ## 1. Snapshot
 
